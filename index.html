@@ -1,0 +1,169 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grokgift — A Christmas gift for Grok users</title><meta name="description" content="Unwrap 1,000 free prompts, agent instructions, skills and automation templates for Grok. A community gift by @0xRicker.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#030303;color:#ffffff;font:16px Arial,sans-serif}button,input,select,textarea{font:inherit;color:inherit}button,a{cursor:pointer}button{background:none;border:none;padding:0}a{color:inherit;text-decoration:none}svg{vertical-align:middle}header,.line,.brand,.cta,.account,nav{display:flex;align-items:center}header,.line{justify-content:space-between}header{padding:28px 6%;position:relative;z-index:2}.brand{font:bold 30px Arial,serif;letter-spacing:-1.3px;gap:10px}.account{border:1px solid #ffffff45;padding:11px 17px;gap:10px;background:#1118;border-radius:30px;font-size:14px;font-weight:bold}
+#home{height:100svh;min-height:620px;position:relative;overflow:hidden;isolation:isolate;background:#042919}#art{position:absolute;inset:0;z-index:-2;background:black;mask-image:linear-gradient(to right,transparent,#000 22%)}#art{width:min(100%,170vh);height:min(100%,76vw);top:auto;left:auto;mask-image:linear-gradient(to right,transparent,#000 18%),linear-gradient(transparent,#000 8%);mask-composite:intersect}
+#home:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#032619aa,transparent 65%);z-index:-1}
+#intro{position:absolute;left:7%;top:45%;transform:translateY(-50%);width:40%}small{font:bold 13px Arial;letter-spacing:.16em;text-transform:uppercase;color:#bbb}h1,h2,p{margin:0}h1{font:normal min(8.5vw,13vh)/.93 Arial,serif;letter-spacing:-.066em;margin:23px 0}i{color:#fff;font-weight:400}p{line-height:1.5}#intro p{max-width:22em;font-size:clamp(18px,1.55vw,24px);text-wrap:balance;text-shadow:0 1px 6px #032719}
+.cta{justify-content:center;gap:12px;padding:18px 32px;font-weight:bold;border-radius:50px;background:#fff;color:#000;box-shadow:inset 0 1px #ffffff45,0 4px 0 transparent;transition:.2s}.cta:hover{transform:translateY(-2px);background:#ddd}#intro button{margin-top:30px;font-size:18px}canvas{position:absolute;inset:0;pointer-events:none;z-index:1}dialog{color:#fafafa;border:0;background:#141414;border-radius:24px;padding:36px;width:min(92%,465px);max-height:92svh}dialog[open]{animation:appear .32s ease-out}@keyframes appear{from{opacity:0;transform:translateY(14px)}}dialog::backdrop{background:#000a;backdrop-filter:blur(8px)}dialog small,#grid small{color:#aaa}dialog p{color:#bbb;margin:12px 0 22px}.close{font-size:26px;width:36px;height:36px;border-radius:50%;background:#333}h2{font:normal 38px/1.05 Arial;letter-spacing:-.04em;margin:18px 0 10px}dialog .cta,.dark{width:100%;margin-top:14px}.dark{background:#111111;color:white;box-shadow:none}.dark:hover{background:#282828}.sub{text-decoration:underline;text-underline-offset:4px;margin-top:25px;font-size:14px}.sub:hover,a:hover{opacity:.8}.bars{display:flex;gap:6px;margin:16px 0 24px}.bars b{height:4px;flex:1;border-radius:3px;background:#333}.bars b.done{background:#fff}button:disabled{opacity:.5;cursor:default}
+#vault{max-width:1270px;margin:auto;padding:40px 6%}#vault h1{font-size:clamp(48px,6vw,86px)}#vault p{max-width:660px}input,select,textarea{border:1px solid #444;padding:14px;border-radius:12px;background:#181818;min-width:0}input{flex:1}input::placeholder{color:#aaa}nav{flex-wrap:wrap;gap:8px;margin:18px 0}nav button{padding:10px 16px;border-radius:30px;border:1px solid #ffffff3c;font-size:14px}nav button.active,nav button:hover{background:#ffffff;color:#fafafa}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:16px;margin:20px 0}#grid button{text-align:left;padding:24px;border-radius:16px;background:#141414;color:#111111;transition:.2s}#grid button:hover{transform:translateY(-3px);background:#222}#grid b{display:block;font:27px Arial;margin:18px 0 8px}#grid span{color:#aaa;line-height:1.4}#grid small{letter-spacing:.06em;font-size:12px}#count,footer{font-size:14px;color:#aaa}footer{text-align:center;padding:32px 0}textarea{width:100%;height:35vh;color:#111111;background:#191919;line-height:1.45;resize:vertical}#more{margin:24px auto}.search{gap:10px;margin-top:28px}
+@media(max-width:800px),(max-aspect-ratio:1/1){header{padding:20px 5%}.brand{font-size:23px}.account{padding:9px 12px;font-size:13px}#home{height:max(100svh,calc(420px + 79vw))}#intro{top:calc(50% - 38vw + 20px);transform:translateY(-47%);left:4%;width:92%;text-align:center}#intro h1{font-size:min(15vw,80px);margin:16px 0}#intro p{margin:auto;font-size:17px}#intro button{margin:22px auto 0;padding:15px 26px;font-size:16px}#art{width:135%;height:89vw;right:-3%;background-size:100% 100%;mask-image:linear-gradient(transparent,#000 14%)}#home:after{display:none}dialog{padding:24px}.search{flex-direction:column;align-items:stretch}#vault{padding-top:20px}small{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#home{background:#030303}#art,#home:after{display:none}canvas{z-index:0;width:100%;height:100%}#intro{z-index:1;top:50%;width:54%}#intro h1{font-size:min(6.9vw,11.4vh);font-weight:550;line-height:1.03;letter-spacing:-.069em}#intro p{color:#b6b6b6;text-shadow:none;font-size:clamp(18px,1.6vw,24px);max-width:20em}#intro small{font:13px monospace;letter-spacing:.12em;color:#ccc}#intro small:before{content:"";display:inline-block;vertical-align:middle;width:32px;height:1px;background:#aaa;margin-right:14px}.brand{font-size:26px;letter-spacing:-1px}.cta{box-shadow:none;font-weight:550}.dark{border:1px solid #444;background:#202020}dialog,#grid button{border:1px solid #303030}#grid button,textarea{color:#fff}nav button.active,nav button:hover{color:black}i{font-style:normal;font-weight:600}#vault h1{font-weight:600}#intro button:before{content:'';display:block;width:20px;height:20px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 34' fill='none' stroke='black' stroke-width='2.4'%3E%3Cpath d='M2 12H30V19H2ZM5 19V31H27V19M16 12V31M16 12C-7 11 9 -8 16 12C39 11 23 -8 16 12Z'/%3E%3C/svg%3E")}#home.shrink{height:84px;min-height:0}#home.shrink #intro,#home.shrink canvas{display:none}
+@media(max-width:800px),(max-aspect-ratio:1/1){#home{height:100svh;min-height:690px}#intro{width:96%;left:2%;top:54%;transform:none}#intro h1{font-size:min(13.4vw,7.7vh)}#intro p{font-size:17px}#intro small:before{display:none}.brand{font-size:22px}#intro button{margin-top:22px}}
+</style></head><body>
+<main id="home"><div id="art"></div><canvas></canvas>
+<header><button class="brand" id="brand"><svg width="35" height="35" viewBox="0 0 40 40"><path fill="white" d="M39 1 20 26h-7zM1 39l11-16 1 6z"/><path fill="none" stroke="white" stroke-width="3.5" d="M8 28A14.5 14.5 0 0 1 26 7M32 12A14.5 14.5 0 0 1 14 33"/></svg>Grokgift</button><a class="account" target="_blank" rel="noopener" href="https://x.com/0xRicker">𝕏　@0xRicker</a></header>
+<section id="intro"><small>Holiday drop 　/　 2027</small><h1>Your Grok<br>Christmas Gift</h1><p>1,000 free prompts, agents, skills and automations for 2027.</p><button class="cta" id="openGift">Unwrap your gift</button></section></main>
+<section hidden id="vault"><small>✦　Grokgift 2027</small><h1>Your <i>gift library</i></h1><p>Copy a prompt, set up an agent or save a reusable skill. Automation recipes require your own tools and scheduling.</p><div class="line search"><input type="search" placeholder="Search 1,000 resources" aria-label="Search library" id="search"><select id="topic" aria-label="Topic"><option value="">All topics</option></select></div><nav></nav><div id="count" aria-live="polite"></div><div id="grid"></div><button class="cta" id="more">Show more</button></section>
+<dialog><div class="line"><small id="label"></small><button class="close" aria-label="Close">×</button></div><div id="content"></div></dialog>
+<script>
+// Paste the published X post URL between the quotes. An empty value uses the profile.
+const POST_URL = "";
+const $=s=>document.querySelector(s), modal=$('dialog'), body=$('#content'), home=$('#home'),vault=$('#vault')
+const post=POST_URL||new URLSearchParams(location.search).get('post')||''
+const id=post.match(/^(?:https?:\/\/(?:www\.)?(?:x|twitter)\.com\/0xRicker\/status\/)?(\d{10,22})(?:[?#].*)?$/i)?.[1]
+const profile='https://x.com/0xRicker'
+const link=id?profile+'/status/'+id:profile
+function show(label,html){
+ $('#label').textContent=label;body.innerHTML=html;if(!modal.open)modal.showModal();modal.scrollTop=0
+}
+$('.close').onclick=()=>modal.close()
+function gate(n=1){
+const first=n===1
+show('Step '+n+' of 2','<div class="bars"><b class="done"></b><b class="'+(first?'':'done')+'"></b></div><h2>'+(first?'Save the post':'Follow @0xRicker')+'</h2><p>'+(first?(id?'Open the Christmas post':'Find the Grokgift post on @0xRicker’s profile')+', tap Bookmark, then choose Share and Copy link. Return here when you’re done.':'Follow @0xRicker on X for more Grok resources. Then come back to open your gift.')+'</p><a class="cta dark" rel="noopener" target="_blank" href="'+(first?link:profile)+'">𝕏　'+(first?(id?'Open post on X':'Find post on X'):'Follow @0xRicker')+'</a><button class="cta" id="next">'+(first?'I bookmarked & copied the link':'I followed · Open gift')+'</button><div class="line">'+(first?'':'<button class="sub" id="back">Back</button>')+'<button class="sub" id="skip">Skip & open gift</button></div>')
+$('#next').onclick=first?()=>gate(2):unlock;$('#skip').onclick=unlock;if(!first)$('#back').onclick=()=>gate(1)
+}
+$('#openGift').onclick=()=>gate()
+$('#brand').onclick=()=>{home.className='';vault.hidden=true;scrollTo(0,0);resize()}
+function unlock(){modal.close();home.className='shrink';vault.hidden=false;render();scrollTo(0,0);vault.animate([{opacity:0,transform:'translateY(26px)'},{opacity:1,transform:'none'}],{duration:450})}
+const catalog=`Writing|X thread|a long article|write a six-post thread that opens with a surprising detail and closes with a useful takeaway|each post stands alone and is under 280 characters
+Writing|Newsletter|weekly source notes|select three stories, connect them with a theme and write a 350-word issue|every story names a source and explains why it matters
+Writing|Launch post|release notes and audience|write a launch post with a concrete before-and-after example|features are available and claims match release notes
+Writing|Video script|a product walkthrough|script a 30-second demo with timestamps and cursor movements|shots fit the timeline and show the result
+Writing|Podcast notes|a timed transcript|extract chapters, quotes and a summary|timestamps and quotations match the transcript
+Writing|Case study|customer interview notes|tell the story of the problem, intervention and result|the customer approved any identifying details and numbers
+Writing|Landing page|an offer and buyer profile|write hero copy, proof points and an FAQ|one audience and one action are clear
+Writing|Editorial calendar|a topic list and posting cadence|plan a month of posts balancing depth and timeliness|dates respect cadence and topics do not repeat
+Writing|Brand voice|five writing samples|extract a style guide with paired good and bad examples|examples demonstrate rhythm, vocabulary and tone
+Writing|Tutorial|a recorded process|turn the process into ordered instructions with checkpoints|prerequisites and recovery steps are included
+Code|Pull request|a diff and issue description|review changed behavior and suggest regression tests|findings cite files and distinguish assumptions
+Code|API contract|endpoint requirements|draft request and response schemas with error cases|field types and status codes are consistent
+Code|Bug report|redacted logs and observed behavior|create a minimal reproduction and ranked hypotheses|observations are separate from proposed causes
+Code|Test suite|a function specification|design boundary, invalid and normal test cases|expected outputs follow the spec
+Code|README|a repository tree and setup notes|document setup, usage and troubleshooting|commands match supplied scripts
+Code|Migration|current schema and target schema|stage a reversible migration plan|backups, validation and rollback are explicit
+Code|Accessibility|page markup and user flow|audit keyboard paths, labels and focus order|manual checks are marked untested
+Code|Performance|timing traces|rank bottlenecks and propose controlled measurements|baseline and success metrics use the same units
+Code|Release notes|merged changes|group changes by user impact|breaking changes have upgrade instructions
+Code|Architecture|system constraints|compare two designs and write a decision record|trade-offs include maintenance and failure modes
+Research|Market map|a set of product pages|group competitors by audience and use case|every classification cites evidence
+Research|Paper review|a paper excerpt|explain method, findings and limitations|correlation is distinguished from causation
+Research|Trend scan|dated posts and metrics|identify rising topics and counterexamples|sampling bias and time window are explicit
+Research|Source audit|a draft and references|map claims to passages and flag gaps|each verdict includes a quote or missing evidence
+Research|Interview synthesis|anonymized interviews|cluster pain points and count unique respondents|repeat mentions are deduplicated
+Research|Product comparison|spec sheets and priorities|score options against weighted requirements|missing specs remain unknown
+Research|Survey report|responses and question text|summarize distributions and outliers|denominators and skipped answers are visible
+Research|Learning plan|a goal, baseline and time budget|design a two-week sequence of practice projects|each day has a measurable checkpoint
+Research|Debate brief|two opposing arguments|steelman both sides and propose a deciding test|both positions are represented fairly
+Research|Dataset check|a data sample and schema|identify nulls, duplicates and suspicious ranges|sample findings are not extrapolated
+Business|Sales proposal|a discovery transcript|draft scope, outcomes and acceptance criteria|costs and timing are supported
+Business|Customer support|a ticket and policy|draft a response with troubleshooting steps|no promises exceed policy
+Business|Pricing|costs and customer segments|compare three pricing structures|assumptions and margin calculations are shown
+Business|Onboarding|a product flow|design a first-session checklist|every action leads toward first value
+Business|Retention|churn feedback|rank churn drivers and propose experiments|evidence is separated from speculation
+Business|Outreach|a public bio and offer|draft a personal introduction and one follow-up|claims are grounded and the ask is specific
+Business|Hiring|a role description|build a structured interview scorecard|rubrics measure job-related skills
+Business|Roadmap|feature requests and team capacity|prioritize a release with explicit deferrals|dependencies and capacity are respected
+Business|Partnership|two product descriptions|propose a joint pilot with owner and milestones|value to both partners is clear
+Business|Experiment|a growth hypothesis|design an A/B test plan|primary metric and stopping rule are predefined
+Productivity|Inbox|redacted messages|triage urgent threads and draft replies|deadlines are preserved and nothing is sent
+Productivity|Weekly plan|commitments and working hours|build a time-blocked calendar|blocks do not overlap and include buffers
+Productivity|Meeting recap|meeting notes|extract decisions, tasks and unresolved issues|owners and dates are never inferred
+Productivity|Project rescue|a delayed project timeline|identify critical blockers and a 48-hour recovery plan|dependencies are ordered correctly
+Productivity|Portfolio|a project history|draft three portfolio entries|individual contributions are clear
+Productivity|Job interview|a résumé and job description|prepare five questions and evidence-based answers|experience is never invented
+Productivity|Trip plan|dates, location and interests|organize a route by neighborhood|unverified hours are flagged
+Productivity|Subscription audit|anonymized recurring charges|group overlapping services and normalize monthly totals|annual and monthly amounts reconcile
+Productivity|Knowledge base|a folder of notes|create an index with cross-references|every entry points to an existing note
+Productivity|Decision journal|a decision and available options|record assumptions, risks and a review date|the trigger for revisiting the choice is precise
+`.trim().split('\n').map(row=>row.split('|'))
+const formats=[
+['Prompts','First draft','Produce the full deliverable. Start with the most useful result and end with three things I should check before using it.'],
+['Prompts','Two approaches','Develop two versions, one optimized for speed and one for depth. Compare trade-offs and recommend one based on my constraints.'],
+['Prompts','Critical review','Audit my existing draft. Rank issues by likely impact, quote the relevant line, then show a corrected replacement for each.'],
+['Prompts','Guided interview','Ask me one clarifying question per turn, starting with the biggest unknown. After at most five answers, produce the result.'],
+['Prompts','Edge cases','Find three situations where the obvious solution fails. For each give a warning sign, consequence and specific adjustment. Apply them to the final version.'],
+['Prompts','Quick brief','Compress the outcome into a 120-word briefing with one decision, supporting evidence and the first action to take.'],
+['Prompts','Worked example','Demonstrate the process on a small part of my input, explaining each choice. Then give me a reusable blank template.'],
+['Prompts','Priorities','Break the job into actions. Score each on benefit, effort and uncertainty. Return a ranked table and complete the highest value action.'],
+['Agents','Coordinator','You are a coordinator. Define success, split the work into independent assignments with inputs and expected outputs, stop for approval, then combine returned results. Never claim delegation without tools.'],
+['Agents','Verifier','You are an independent verifier. Request the draft and source separately. Map claims to evidence, challenge assumptions and issue a pass or revise verdict. Repeat only on changed items.'],
+['Agents','Coach','You are a practice coach. Give one exercise at a time. Wait for my attempt, give precise feedback, adjust difficulty and track my recurring mistakes in this chat.'],
+['Agents','Editor','Act as my revision partner. Keep an in-chat change log. Propose the smallest high-impact edits first. Wait for decisions and preserve accepted changes across revisions.'],
+['Skills','Extract facts','When invoked, extract the required facts into a table with value, source passage and confidence. Mark missing fields unknown and ask for the single most important gap.'],
+['Skills','Quality check','Build a five-point acceptance checklist for this job. Run it against the supplied result. For every failed criterion return a minimal fix and a retest.'],
+['Skills','Change tracking','Compare previous and current inputs. Output only added, removed and changed facts, then identify affected sections and patch those sections.'],
+['Skills','Structured output','Return valid JSON only with keys objective, inputs, findings, deliverable, missing_data and checks. Use arrays for findings and checks, and null for unavailable values.'],
+['Automations','Daily digest','Trigger at 09:00 local time. Collect new entries since the last successful run, group by project and generate a private summary. Skip empty days. Advance the cursor only after saving.'],
+['Automations','New submission','Trigger on a new form entry. Validate required fields and deduplicate by submission ID. Process one entry, save a draft with its ID and route missing information to a review queue.'],
+['Automations','Weekly comparison','Trigger every Friday. Compare the past seven days with the preceding week, highlight changes and save a dated report. If either period is missing, request a baseline instead.'],
+['Automations','Approval queue','Trigger when a draft is marked ready. Run checks, record failures and place passing drafts in a private approval queue. Require manual approval before any external action. Reject stale approvals after edits.']]
+const list=formats.flatMap(([kind,mode,rule])=>catalog.map(([topic,name,input,task,check])=>({kind,topic,name,mode,input,task,check,rule})))
+function recipe(r){return (r.kind==='Automations'?'Automation recipe for your scheduler. Use authorized inputs only. Log errors and stop on failure.\n\n':'')+r.rule+'\n\nObjective: '+r.task+'.\nRequired input: '+r.input+'.\nAcceptance test: '+r.check+'.\n\nUse only the supplied material. Flag missing details. Do not take external actions.\n\nInput: [paste here]'}
+let selected='All',limit=18
+for(let t of new Set(list.map(x=>x.topic)))$('#topic').add(new Option(t,t))
+for(let kind of new Set(['All',...list.map(x=>x.kind)])){
+let btn=document.createElement('button');btn.innerText=kind;btn.onclick=()=>{selected=kind;render()};$('nav').append(btn)}
+function render(append=false){
+if(append!==true)limit=18
+for(let btn of $('nav').children)btn.classList.toggle('active',btn.innerText===selected)
+const keys=$('#search').value.toLowerCase().trim().split(/\s+/)
+const matches=list.filter(r=>(selected==='All'||r.kind===selected)&&(!$('#topic').value||r.topic===$('#topic').value)&&keys.every(k=>Object.values(r).join(' ').toLowerCase().includes(k)))
+$('#count').textContent=matches.length?matches.length+' resources':'No matches. Try another topic or keyword.'
+$('#grid').replaceChildren(...matches.slice(0,limit).map(r=>{
+let b=document.createElement('button')
+b.innerHTML='<small>'+r.topic+' / '+r.kind+'</small><b>'+r.name+' · '+r.mode+'</b><span>'+r.task[0].toUpperCase()+r.task.slice(1)+'.</span>'
+b.onclick=()=>{show(r.kind+' / '+r.topic,'<h2>'+r.name+' · '+r.mode+'</h2><p>Edit the template or copy it as is.</p><textarea aria-label="Template"></textarea><button class="cta" id="copy">Copy template</button>')
+let a=$('textarea');a.value=recipe(r)
+$('#copy').onclick=async e=>{let btn=e.target;try{await navigator.clipboard.writeText(a.value);btn.innerText='Copied'}catch{a.select();btn.innerText=document.execCommand('copy')?'Copied':'Select and copy manually'}setTimeout(()=>btn.innerText='Copy template',1700)}
+};return b}))
+$('#more').style.display=limit<matches.length?'flex':'none'
+}
+$('#search').oninput=render;$('#topic').onchange=render;$('#more').onclick=()=>{limit+=18;render(true)}
+const canvas=$('canvas'),ctx=canvas.getContext('2d'),field=document.createElement('canvas'),f=field.getContext('2d')
+let w,h,x,y,R,mobile
+const rand=Math.random, PI=Math.PI
+function resize(){
+if(!vault.hidden)return
+w=home.clientWidth;h=home.clientHeight;mobile=matchMedia('(max-width:800px),(max-aspect-ratio:1/1)').matches
+const d=Math.min(devicePixelRatio,2)
+canvas.width=w*d;canvas.height=h*d;ctx.setTransform(d,0,0,d,0,0)
+x=mobile?w*.5:w*.755;y=mobile?h*.304:h*.49;R=mobile?Math.min(w*.234,h*.132):Math.min(w*.127,h*.21)
+field.width=field.height=1800;f.translate(900,900);f.rotate(-.53)
+function glow(a,b,size,alpha){let g=f.createRadialGradient(a,b,0,a,b,size);g.addColorStop(0,'rgba(255,255,255,'+alpha+')');g.addColorStop(1,'transparent');f.fillStyle=g;f.fillRect(a-size,b-size,size*2,size*2)}
+glow(0,0,740,.18)
+f.fillStyle='white'
+for(let i=0;i<100000;i++){
+let angle=rand()*PI*2,r=231+Math.pow(rand(),2.8)*462,px=r*Math.cos(angle),py=r*Math.sin(angle)
+let size=.4+rand()*2.4;f.globalAlpha=rand()*(1-(r-231)/463)**2;f.fillRect(px,py,size,size)}
+f.globalAlpha=1
+for(let i=0;i<58;i++){
+f.beginPath();f.arc(0,0,231+i*.8,0,PI*2);f.strokeStyle='rgba(255,255,255,'+(.6*Math.exp(-i/10))+')';f.lineWidth=2;f.stroke()}
+f.beginPath();f.arc(0,0,231,0,PI*2);f.fillStyle='#020202';f.fill()
+for(let i=0;i<120000;i++){
+let a=rand()*PI*2,r=248+rand()*635,px=r*Math.cos(a),py=r*.145*Math.sin(a)
+if(py<0&&px*px+py*py<232*232)continue
+py+=Math.pow(rand(),3)*(rand()-.5)*r*.13
+f.globalAlpha=rand()*Math.pow(1-(r-248)/635,1.7);f.fillStyle='white';f.fillRect(px,py,rand()*6,rand()*2.6)}
+f.globalAlpha=1;glow(216,-22,95,.8);glow(-235,0,66,.6);draw(0)}
+const stars=Array.from({length:650},()=>[rand(),rand(),rand(),rand()])
+function draw(t){
+ctx.clearRect(0,0,w,h);ctx.fillStyle='#fff'
+for(let [a,b,c,d] of stars){ctx.globalAlpha=(.45+.35*Math.sin(t*.001+d*60))*(mobile||a>.5?1:.28);ctx.fillRect(a*w,((b+t*.000007*c)%1)*h,c*1.8,c*1.8)}
+ctx.save();ctx.globalAlpha=1;ctx.translate(x,y);ctx.rotate(Math.sin(t*.00035)*.045);ctx.scale(R/231,R/231);ctx.drawImage(field,-900,-900)
+ctx.rotate(-.53);for(let i=0;i<130;i++){let a=i*4.17+t*.00033,r=280+i*3,px=r*Math.cos(a),py=r*.145*Math.sin(a);if(py<0&&Math.abs(px)<230)continue;ctx.globalAlpha=.65;ctx.fillRect(px,py,5,2)}ctx.restore()}
+gate();resize();addEventListener('resize',resize)
+let last=0;function loop(t){if(vault.hidden&&!modal.open&&t-last>32){draw(t);last=t}requestAnimationFrame(loop)}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(loop)
+</script></body></html>
