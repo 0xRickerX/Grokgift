@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Grokgift — A Christmas gift for Grok users</title><meta name="description" content="Unwrap 1,000 free prompts, agent instructions, skills and automation templates for Grok. A community gift by @0xRicker.">
+<title>Grokgift — A Christmas gift for Grok users</title><meta name="description" content="Unwrap 1,000 free prompts, agent instructions, skills and automation templates for Grok. A community gift by @0xMortyx.">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#030303;color:#ffffff;font:16px Arial,sans-serif}button,input,select,textarea{font:inherit;color:inherit}button,a{cursor:pointer}button{background:none;border:none;padding:0}a{color:inherit;text-decoration:none}svg{vertical-align:middle}header,.line,.brand,.cta,.account,nav{display:flex;align-items:center}header,.line{justify-content:space-between}header{padding:28px 6%;position:relative;z-index:2}.brand{font:bold 30px Arial,serif;letter-spacing:-1.3px;gap:10px}.account{border:1px solid #ffffff45;padding:11px 17px;gap:10px;background:#1118;border-radius:30px;font-size:14px;font-weight:bold}
 #home{height:100svh;min-height:620px;position:relative;overflow:hidden;isolation:isolate;background:#042919}#art{position:absolute;inset:0;z-index:-2;background:black;mask-image:linear-gradient(to right,transparent,#000 22%)}#art{width:min(100%,170vh);height:min(100%,76vw);top:auto;left:auto;mask-image:linear-gradient(to right,transparent,#000 18%),linear-gradient(transparent,#000 8%);mask-composite:intersect}
@@ -14,7 +14,7 @@
 #postLink{display:block;width:100%;margin-top:9px;color:white;background:#0b0b0b;border:1px solid #555}#postLink:focus{outline:2px solid #ddd}#postLink::placeholder{color:#999}#postLabel{display:block;margin-top:19px;font-size:14px;font-weight:600}#linkError{color:#ffa6a6;font-size:14px;line-height:1.4;margin-top:8px}#linkError:empty{display:none}
 </style></head><body>
 <main id="home"><div id="art"></div><canvas></canvas>
-<header><button class="brand" id="brand"><svg width="35" height="35" viewBox="0 0 40 40"><path fill="white" d="M39 1 20 26h-7zM1 39l11-16 1 6z"/><path fill="none" stroke="white" stroke-width="3.5" d="M8 28A14.5 14.5 0 0 1 26 7M32 12A14.5 14.5 0 0 1 14 33"/></svg>Grokgift</button><a class="account" target="_blank" rel="noopener" href="https://x.com/0xRicker">𝕏　@0xRicker</a></header>
+<header><button class="brand" id="brand"><svg width="35" height="35" viewBox="0 0 40 40"><path fill="white" d="M39 1 20 26h-7zM1 39l11-16 1 6z"/><path fill="none" stroke="white" stroke-width="3.5" d="M8 28A14.5 14.5 0 0 1 26 7M32 12A14.5 14.5 0 0 1 14 33"/></svg>Grokgift</button><a class="account" target="_blank" rel="noopener" href="https://x.com/0xMortyx">𝕏　@0xMortyx</a></header>
 <section id="intro"><small>Holiday drop 　/　 2027</small><h1>Your Grok<br>Christmas Gift</h1><p>1,000 free prompts, agents, skills and automations for 2027.</p><button class="cta" id="openGift">Unwrap your gift</button></section></main>
 <section hidden id="vault"><small>✦　Grokgift 2027</small><h1>Your <i>gift library</i></h1><p>Copy a prompt, set up an agent or save a reusable skill. Automation recipes require your own tools and scheduling.</p><div class="line search"><input type="search" placeholder="Search 1,000 resources" aria-label="Search library" id="search"><select id="topic" aria-label="Topic"><option value="">All topics</option></select></div><nav></nav><div id="count" aria-live="polite"></div><div id="grid"></div><button class="cta" id="more">Show more</button></section>
 <dialog><div class="line"><small id="label"></small><button class="close" aria-label="Close">×</button></div><div id="content"></div></dialog>
@@ -23,8 +23,8 @@
 const POST_URL = "";
 const $=s=>document.querySelector(s), modal=$('dialog'), body=$('#content'), home=$('#home'),vault=$('#vault')
 const post=POST_URL||new URLSearchParams(location.search).get('post')||''
-const id=post.match(/^(?:https?:\/\/(?:www\.)?(?:x|twitter)\.com\/0xRicker\/status\/)?(\d{10,22})(?:[?#].*)?$/i)?.[1]
-const profile='https://x.com/0xRicker'
+const id=post.match(/^(?:https?:\/\/(?:www\.)?(?:x|twitter)\.com\/0xMortyx\/status\/)?(\d{10,22})(?:[?#].*)?$/i)?.[1]
+const profile='https://x.com/0xMortyx'
 const link=id?profile+'/status/'+id:profile
 function show(label,html){
  $('#label').textContent=label;body.innerHTML=html;if(!modal.open)modal.showModal();modal.scrollTop=0
@@ -33,15 +33,15 @@ $('.close').onclick=()=>modal.close()
 let pastedLink=''
 function gate(n=1){
 const first=n===1
-show('Step '+n+' of 2','<div class="bars"><b class="done"></b><b class="'+(first?'':'done')+'"></b></div><h2>'+(first?'Save the post':'Follow @0xRicker')+'</h2><p>'+(first?(id?'Open the Christmas post':'Find the Grokgift post on @0xRicker’s profile')+', tap Bookmark, then choose Share and Copy link. Paste the link below.':'Follow @0xRicker on X for more Grok resources. Then come back to open your gift.')+'</p><a class="cta dark" rel="noopener" target="_blank" href="'+(first?link:profile)+'">𝕏　'+(first?(id?'Open post on X':'Find post on X'):'Follow @0xRicker')+'</a>'+(first?'<label id="postLabel" for="postLink">Paste the post link</label><input id="postLink" type="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="https://x.com/0xRicker/status/…" aria-describedby="linkError" required><div id="linkError" role="status"></div>':'')+'<button class="cta" id="next">'+(first?'Continue':'I followed · Open gift')+'</button><div class="line">'+(first?'':'<button class="sub" id="back">Back</button>')+'<button class="sub" id="skip">Skip & open gift</button></div>')
+show('Step '+n+' of 2','<div class="bars"><b class="done"></b><b class="'+(first?'':'done')+'"></b></div><h2>'+(first?'Save the post':'Follow @0xMortyx')+'</h2><p>'+(first?(id?'Open the Christmas post':'Find the Grokgift post on @0xMortyx’s profile')+', tap Bookmark, then choose Share and Copy link. Paste the link below.':'Follow @0xMortyx on X for more Grok resources. Then come back to open your gift.')+'</p><a class="cta dark" rel="noopener" target="_blank" href="'+(first?link:profile)+'">𝕏　'+(first?(id?'Open post on X':'Find post on X'):'Follow @0xMortyx')+'</a>'+(first?'<label id="postLabel" for="postLink">Paste the post link</label><input id="postLink" type="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="https://x.com/0xMortyx/status/…" aria-describedby="linkError" required><div id="linkError" role="status"></div>':'')+'<button class="cta" id="next">'+(first?'Continue':'I followed · Open gift')+'</button><div class="line">'+(first?'':'<button class="sub" id="back">Back</button>')+'<button class="sub" id="skip">Skip & open gift</button></div>')
 if(first){
 const field=$('#postLink'), next=$('#next'), error=$('#linkError')
 field.value=pastedLink
 function check(){
  pastedLink=field.value.trim()
- const match=pastedLink.match(/^https?:\/\/(?:(?:www|mobile)\.)?(?:x|twitter)\.com\/0xRicker\/status\/([1-9]\d{9,21})(?:\/(?:photo|video)\/\d+)?\/?(?:[?#]\S*)?$/i)
+ const match=pastedLink.match(/^https?:\/\/(?:(?:www|mobile)\.)?(?:x|twitter)\.com\/0xMortyx\/status\/([1-9]\d{9,21})(?:\/(?:photo|video)\/\d+)?\/?(?:[?#]\S*)?$/i)
  next.disabled=!match||!!(id&&match[1]!==id)
- error.textContent=pastedLink&&next.disabled?(match?'Please paste the link to the Grokgift post.':'Use a direct X post link from @0xRicker.'):''
+ error.textContent=pastedLink&&next.disabled?(match?'Please paste the link to the Grokgift post.':'Use a direct X post link from @0xMortyx.'):''
  field.setAttribute('aria-invalid',String(!!error.textContent))
 }
 field.oninput=check
