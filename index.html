@@ -48,7 +48,36 @@ field.oninput=check
 field.onkeydown=e=>{if(e.key==='Enter')next.click()}
 check()
 next.onclick=()=>{check();if(!next.disabled)gate(2)}
-}else $('#next').onclick=unlock;$('#skip').onclick=unlock;if(!first)$('#back').onclick=()=>gate(1)
+}else{
+ const started=performance.now(), confirm=$('#next')
+ const warning=document.createElement('p')
+ warning.setAttribute('role','status')
+ warning.style.cssText='margin:16px 0 0;font-size:15px;line-height:1.45;color:#eee'
+ warning.hidden=true
+ confirm.before(warning)
+ confirm.onclick=()=>{
+  if(confirm.disabled)return
+  if(performance.now()-started>=5000){unlock();return}
+  warning.hidden=false
+  warning.textContent='Are you sure? That was quick. Double-check that you’re following @0xMortyx on X, then confirm again in 5 seconds.'
+  confirm.disabled=true
+  const until=performance.now()+5000
+  function tick(){
+   if(!modal.open||!confirm.isConnected)return
+   const left=until-performance.now()
+   if(left>0){
+    confirm.textContent='Try again in '+Math.ceil(left/1000)+'s'
+    setTimeout(tick,Math.min(150,left+1))
+    return
+   }
+   warning.textContent='If you’re following @0xMortyx, you can confirm now.'
+   confirm.disabled=false
+   confirm.textContent='I followed · Open gift'
+  }
+  tick()
+ }
+}
+$('#skip').onclick=unlock;if(!first)$('#back').onclick=()=>gate(1)
 }
 $('#openGift').onclick=()=>gate()
 $('#brand').onclick=()=>{home.className='';vault.hidden=true;scrollTo(0,0);resize()}
